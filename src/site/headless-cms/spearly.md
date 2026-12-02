@@ -1,44 +1,32 @@
 ---
 title: Spearly CMS
-homepage: https://cms.spearly.com
+homepage: https://spearly.com/en/cms/
 twitter: spearlycom
 opensource: "No"
 typeofcms: "API Driven"
 supportedgenerators:
   - All
-description: Spearly CMS is a headless CMS easy to embed and easy to use. You can embed content into your site for few steps.
+description: Spearly CMS is a headless CMS with A/B testing built in. Add it to an existing site with a tag, with no limit on the number of content entries.
 images:
   - path: /img/cms/spearly-manager.png
 ---
 ## Spearly CMS
 
-[Spearly CMS](https://cms.spearly.com) is a headless CMS easy to embed and easy to use. You can embed content into your site for few steps.
+[Spearly CMS](https://spearly.com/en/cms/) is a headless CMS with A/B testing built in. You add it to an existing site by embedding a tag, and there is no limit on the number of content entries.
 
-Spearly CMS improve your making experience of site.
+Spearly CMS is a hosted, paid service. It starts with a 14-day free trial, and no credit card is required to sign up.
 
 ### Features
 
-- REST API.
-- Embed JavaScript Library.
-- Team feature: Spearly has team feature for managing content with multiple users.
-- Form feature: Online form creator and embed form easily.
-- Preview feature: You can get preview of content by using preview key.
-- WebHook feature
+- A/B testing is built in. Create and run tests from the dashboard, check runs and conversions, and publish the winning content with one click.
+- Embed it with a tag in any site where you can edit HTML, including WordPress, or in just one part of an existing site.
+- Unlimited content entries on every plan. Plans differ mainly in the number of content types.
+- MCP support: AI tools that support MCP can read, create, update and publish content.
+- Editing API: create, update, delete and publish content types, content and forms with a management access token. Tokens have scopes and requests are rate limited.
+- Content API for fetching content, with an API reference at [docs.spearly.com](https://docs.spearly.com/).
+- Preview of draft content before publishing.
+- Forms and team members, with limits that depend on the plan.
 
-### Embed JavaScript Syntax
+### Spearly Series
 
-You can embed a content by following code:
-
-```
-<div cms-loop>
-  <h1>{%= content_title %}</h1>
-  <p>{%= content_description %}</p>
-</div>
-```
-
-### Searply Series
-
-Spearly CLOUD:
-
-- Hosting and deploying your site from GitHub or static site files.
-- Spearly CLOUD can set the original domain.
+Spearly CLOUD is a separate product for static site hosting, built as the delivery side of Spearly CMS. It deploys from GitHub and supports custom domains. See [Spearly CLOUD](https://spearly.com/en/cloud/).
