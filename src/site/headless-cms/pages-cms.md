@@ -1,13 +1,13 @@
 ---
 title: Pages CMS
-repo: pages-cms/pages-cms
+repo: hunvreus/pagescms
 homepage: https://pagescms.org/
 twitter: pagescms
 opensource: "Yes"
 typeofcms: "Git-based"
 supportedgenerators:
   - All
-description: "Pages CMS is an Open Source CMS built on top of GitHub you can start using with a single click. It is ideal to manage static websites: Next.js, Astro, Nuxt, Hugo, Jekyll, 11ty, Zod, etc."
+description: "Pages CMS is an open-source editor for content and media stored in GitHub. Edit Markdown, front matter and data files for Astro, Jekyll, Hugo, Eleventy, Next.js and other frameworks."
 images:
   - path: /img/cms/pages-cms-1.png
   - path: /img/cms/pages-cms-2.png
@@ -16,22 +16,11 @@ images:
 
 # What is Pages CMS?
 
-[Pages CMS](https://pagescms.org/) is an [Open Source](https://github.com/pages-cms/pages-cms) Content Management System built for static websites and apps (Next.js, Astro, VuePress, Hugo, Nuxt, Jekyll, 11ty, etc).
+[Pages CMS](https://github.com/hunvreus/pagescms) is an open-source, Git-based content management system. It reads a `.pages.yml` file from your repository to determine which files editors can change, which fields to display and where to store uploads.
 
-It allows you to edit your website's or app's content directly on GitHub via a user-friendly interface. 
+For example, a blog can expose the title, date, cover image and body of each Markdown post in a form. When an editor saves the post, Pages CMS commits the changes to GitHub. Your existing build and deployment process publishes the site.
 
-# Packed with features
+# Getting started
 
-- **Nothing to install or deploy**: you can use Pages CMS entirely online without having to install or deploy anything.
-- **Full configurable**: configure content types, views, search, and more.
-- **Visual editor**: use WYSIWYG editors and interactive widgets to manage your content. 
-- **Full media management**: drag and drop images, upload multiple files at once, organize folders, etc.
-- **Full text search**: run fuzzy search on your content, filter by fields and term presence, etc.
-- **Works with all generators**: Hugo, Next.js, Nuxt, Astro, Jekyll, 11ty... As long as you're saving flat files, you can use Pages CMS.
-- **Supports all file formats**: YAML/JSON/TOML frontmatter, regular YAML/JSON/TOML, Markdown, HTML, Javascript, and more.
-- ...
-
-# How to use Pages CMS?
-
-- **[Use the online version (recommended) →](https://app.pagescms.org/)**
-- **[Install or deploy your own version →](https://pagescms.org/docs/development/)**
+- [Configure an existing repository](https://pagescms.org/docs/quick-start/) or [choose a framework starter](https://pagescms.org/frameworks/).
+- Use the [hosted editor](https://app.pagescms.org/) with a [free or paid plan](https://pagescms.org/pricing/), or [self-host Pages CMS](https://pagescms.org/docs/self-hosting/).
