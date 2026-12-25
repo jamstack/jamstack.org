@@ -32,7 +32,7 @@ Pagemancer has been tested on sample sites built with Next.js, Astro, SvelteKit,
 You need Git and Node.js 20 or newer, on Linux, macOS or WSL. In your site's folder, run:
 
 ```bash
-npx https://pagemancer.com/get
+npx pagemancer
 ```
 
 The editor opens in your browser. Your files stay as they are until you press Publish.
